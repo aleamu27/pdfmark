@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/aleamu27/pdfmark/releases/latest"><img src="https://img.shields.io/badge/Download-PDFMark%20for%20Mac-5B6BFA?style=for-the-badge&logo=apple&logoColor=white" alt="Download PDFMark for Mac"></a>
+  <a href="https://github.com/aleamu27/pdfmark/releases/latest/download/PDFMark.dmg"><img src="https://img.shields.io/badge/Download-PDFMark%20for%20Mac-5B6BFA?style=for-the-badge&logo=apple&logoColor=white" alt="Download PDFMark for Mac"></a>
 </p>
 
 <p align="center">
@@ -99,7 +99,7 @@ change its content.
 
 ## Install
 
-1. **[Download the latest `PDFMark.dmg`](https://github.com/aleamu27/pdfmark/releases/latest)**,
+1. **[Download the latest `PDFMark.dmg`](https://github.com/aleamu27/pdfmark/releases/latest/download/PDFMark.dmg)**,
    open it and drag **PDFMark** into **Applications**.
 2. Open PDFMark from Applications.
    <details>
@@ -171,7 +171,8 @@ NOTARY_PROFILE=pdfmark ./scripts/release.sh
 
 Without one the release is ad-hoc signed. Bump `CFBundleShortVersionString` /
 `CFBundleVersion` in `Resources/Info.plist` before each release, then attach the
-DMG to a GitHub release. Releases use bundle id `no.pdfmark.app`; `build.sh`
+DMG to a GitHub release as `PDFMark.dmg` (no version in the name: the download
+button links to `releases/latest/download/PDFMark.dmg`). Releases use bundle id `no.pdfmark.app`; `build.sh`
 dev builds use `no.pdfmark.app.dev2`, so their Accessibility grants never
 interfere. `build.sh` signs with a stable Apple Development identity because TCC
 keys the Accessibility grant to the code signature — ad-hoc signatures change
